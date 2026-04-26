@@ -1,0 +1,32 @@
+{
+  "name": "African Bazaar",
+  "tagline": "Authentic African goods right here in St. Louis",
+  "about": "Welcome to African Bazaar, your neighborhood spot for vibrant treasures from across the continent. We're a family-owned business that believes in bringing the richness of African culture to Saint Louis. Stop by and explore our unique selection \u2013 you never know what beautiful piece you might find to take home. We're more than just a shop; we're a little slice of Africa right here on your block.",
+  "services": [
+    {
+      "name": "Imported Crafts",
+      "description": "Discover unique, handcrafted items like masks, sculptures, and home decor, directly imported from various African regions."
+    },
+    {
+      "name": "Textiles & Clothing",
+      "description": "Browse our colorful collection of authentic African fabrics, clothing, and accessories, perfect for any occasion."
+    },
+    {
+      "name": "Cultural Imports",
+      "description": "Explore a curated selection of items that showcase the diverse art, music, and traditions of African cultures."
+    }
+  ],
+  "phone": "+1 314-865-2277",
+  "address": "2715 Cherokee Street, Saint Louis, MO, 63118",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63118",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#8c0986",
+    "accent": "#42088e"
+  },
+  "recommended_domain": "africanbazaar.us",
+  "template": "minimal"
+}
